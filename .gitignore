@@ -1,0 +1,15 @@
+**/__pycache__/
+
+airflow.db
+
+logs
+
+simple_auth_manager_passwords.*
+
+pasta*
+semana*
+
+venv/
+
+.env
+
